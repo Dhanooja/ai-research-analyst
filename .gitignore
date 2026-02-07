@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+ai_agent/
+env/
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+test_data/
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
